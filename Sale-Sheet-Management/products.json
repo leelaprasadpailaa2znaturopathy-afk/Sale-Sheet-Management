@@ -1,0 +1,1024 @@
+{
+  "categories": [
+    {
+      "id": "C01",
+      "name": "SWEETS",
+      "products": [
+        {
+          "id": "P0001",
+          "name": "Anjeer Delight",
+          "weight": "250g",
+          "price": 549
+        },
+        {
+          "id": "P0002",
+          "name": "Amamranth Seed Balls",
+          "weight": "200g",
+          "price": 249
+        },
+        {
+          "id": "P0003",
+          "name": "Anjeer Dry fruit Bites",
+          "weight": "250g",
+          "price": 499
+        },
+        {
+          "id": "P0004",
+          "name": "Anjeer Dryfruit bites",
+          "weight": "250g",
+          "price": 499
+        },
+        {
+          "id": "P0005",
+          "name": "Badam Barfi",
+          "weight": "250g",
+          "price": 499
+        },
+        {
+          "id": "P0006",
+          "name": "Black sesame balls",
+          "weight": "200g",
+          "price": 249
+        },
+        {
+          "id": "P0007",
+          "name": "Black Til Chikki",
+          "weight": "300g",
+          "price": 349
+        },
+        {
+          "id": "P0008",
+          "name": "calcium Chikki",
+          "weight": "300g",
+          "price": 349
+        },
+        {
+          "id": "P0009",
+          "name": "calcium laddoo",
+          "weight": "200g",
+          "price": 279
+        },
+        {
+          "id": "P0010",
+          "name": "Chia Peanut Chikki",
+          "weight": "200g",
+          "price": 279
+        },
+        {
+          "id": "P0011",
+          "name": "Chikkis",
+          "weight": "275g",
+          "price": 299
+        },
+        {
+          "id": "P0012",
+          "name": "Date Bites",
+          "weight": "250g",
+          "price": 499
+        },
+        {
+          "id": "P0013",
+          "name": "Dryfruit Protein bites",
+          "weight": "250g",
+          "price": 525
+        },
+        {
+          "id": "P0014",
+          "name": "Flax Seed Chikki",
+          "weight": "300g",
+          "price": 299
+        },
+        {
+          "id": "P0015",
+          "name": "Kaju Barfi",
+          "weight": "250g",
+          "price": 425
+        },
+        {
+          "id": "P0016",
+          "name": "Moringa Peanut Chikki",
+          "weight": "200g",
+          "price": 279
+        },
+        {
+          "id": "P0017",
+          "name": "Natural Chocolates",
+          "weight": "250g",
+          "price": 325
+        },
+        {
+          "id": "P0018",
+          "name": "Protein Laddoo",
+          "weight": "200g",
+          "price": 370
+        },
+        {
+          "id": "P0019",
+          "name": "Rose Bites",
+          "weight": "250g",
+          "price": 499
+        },
+        {
+          "id": "P0020",
+          "name": "white Sesame Balls",
+          "weight": "200g",
+          "price": 249
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "COOKIES",
+      "products": [
+        {
+          "id": "P0021",
+          "name": "Date Palm Cookies",
+          "weight": "200g",
+          "price": 399
+        },
+        {
+          "id": "P0022",
+          "name": "Almond Palm Cookies",
+          "weight": "200g",
+          "price": 399
+        },
+        {
+          "id": "P0023",
+          "name": "Cashew Palm Cookies",
+          "weight": "200g",
+          "price": 399
+        },
+        {
+          "id": "P0024",
+          "name": "Moringa Oats Cookies",
+          "weight": "200g",
+          "price": 379
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "name": "NATURAL SWEETNER",
+      "products": [
+        {
+          "id": "P0025",
+          "name": "Cane Jaggery",
+          "weight": "500g",
+          "price": 110
+        },
+        {
+          "id": "P0026",
+          "name": "palm Jaggerey",
+          "weight": "250g",
+          "price": 299
+        },
+        {
+          "id": "P0027",
+          "name": "Dry Dates Powder",
+          "weight": "250g",
+          "price": 279
+        },
+        {
+          "id": "P0028",
+          "name": "Wild Date Palm",
+          "weight": "250g",
+          "price": 299
+        },
+        {
+          "id": "P0029",
+          "name": "Multi Floral Honey",
+          "weight": "350g",
+          "price": 649
+        },
+        {
+          "id": "P0030",
+          "name": "Dates Syrup",
+          "weight": "350g",
+          "price": 299
+        },
+        {
+          "id": "P0031",
+          "name": "Small Bee Honey",
+          "weight": "350g",
+          "price": 850
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "name": "POWDERS ( 100g )",
+      "products": [
+        {
+          "id": "P0032",
+          "name": "Amla TIppasatu",
+          "weight": "100g",
+          "price": 599
+        },
+        {
+          "id": "P0033",
+          "name": "Arjun chal Powder",
+          "weight": "100g",
+          "price": 199
+        },
+        {
+          "id": "P0034",
+          "name": "Arappu Powder",
+          "weight": "200g",
+          "price": 199
+        },
+        {
+          "id": "P0035",
+          "name": "Beetroot Powder",
+          "weight": "100g",
+          "price": 199
+        },
+        {
+          "id": "P0036",
+          "name": "Bhumi Amla",
+          "weight": "100g",
+          "price": 169
+        },
+        {
+          "id": "P0037",
+          "name": "Carrot Powder",
+          "weight": "100g",
+          "price": 199
+        },
+        {
+          "id": "P0038",
+          "name": "Pudina",
+          "weight": "100g",
+          "price": 149
+        },
+        {
+          "id": "P0039",
+          "name": "Spinach Powder",
+          "weight": "100g",
+          "price": 199
+        },
+        {
+          "id": "P0040",
+          "name": "Tomato",
+          "weight": "100g",
+          "price": 159
+        },
+        {
+          "id": "P0041",
+          "name": "Wheat Grass",
+          "weight": "100g",
+          "price": 249
+        },
+        {
+          "id": "P0042",
+          "name": "Ash Gourd",
+          "weight": "100g",
+          "price": 299
+        },
+        {
+          "id": "P0043",
+          "name": "Ashwagandha Powder",
+          "weight": "50g",
+          "price": 499
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "name": "POWDERS",
+      "products": [
+        {
+          "id": "P0044",
+          "name": "ABCD Powder",
+          "weight": "250g",
+          "price": 379
+        },
+        {
+          "id": "P0045",
+          "name": "Amla Powder",
+          "weight": "250g",
+          "price": 369
+        },
+        {
+          "id": "P0046",
+          "name": "Bahubali Powder",
+          "weight": "200g",
+          "price": 479
+        },
+        {
+          "id": "P0047",
+          "name": "Bhumi Amla Powder",
+          "weight": "200g",
+          "price": 299
+        },
+        {
+          "id": "P0048",
+          "name": "Amchur Powder",
+          "weight": "250g",
+          "price": 329
+        },
+        {
+          "id": "P0049",
+          "name": "Fenugreek Seeds",
+          "weight": "250g",
+          "price": 330
+        },
+        {
+          "id": "P0050",
+          "name": "Moringa Powder",
+          "weight": "250g",
+          "price": 349
+        },
+        {
+          "id": "P0051",
+          "name": "Red Chilli Powder",
+          "weight": "250g",
+          "price": 399
+        },
+        {
+          "id": "P0052",
+          "name": "Spirulina Powder",
+          "weight": "250g",
+          "price": 540
+        },
+        {
+          "id": "P0053",
+          "name": "Touch Me Not Powder",
+          "weight": "200g",
+          "price": 299
+        },
+        {
+          "id": "P0054",
+          "name": "Triphala Chooram",
+          "weight": "250g",
+          "price": 369
+        },
+        {
+          "id": "P0055",
+          "name": "Turmeric powder",
+          "weight": "250g",
+          "price": 399
+        },
+        {
+          "id": "P0056",
+          "name": "Ash Gourd Powder",
+          "weight": "250g",
+          "price": 699
+        },
+        {
+          "id": "P0057",
+          "name": "Velvet Beans powder",
+          "weight": "250g",
+          "price": 470
+        },
+        {
+          "id": "P0058",
+          "name": "Wheeat grass powder",
+          "weight": "200g",
+          "price": 449
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "name": "SEA BUCKTHRON",
+      "products": [
+        {
+          "id": "P0059",
+          "name": "Powder",
+          "weight": "100g",
+          "price": 299
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "name": "OILS",
+      "products": [
+        {
+          "id": "P0060",
+          "name": "Moringa Pain oil",
+          "weight": "100ml",
+          "price": 599
+        },
+        {
+          "id": "P0061",
+          "name": "Hair oil",
+          "weight": "100ml",
+          "price": 650
+        },
+        {
+          "id": "P0062",
+          "name": "Herbal Hair Oil",
+          "weight": "200ml",
+          "price": 599
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "name": "INSTANT FOODS",
+      "products": [
+        {
+          "id": "P0063",
+          "name": "Cow pea pasta",
+          "weight": "180g",
+          "price": 149
+        },
+        {
+          "id": "P0064",
+          "name": "Instant Foxtail Noodles",
+          "weight": "125g",
+          "price": 120
+        },
+        {
+          "id": "P0065",
+          "name": "Jowar Mamuara",
+          "weight": "250g",
+          "price": 349
+        },
+        {
+          "id": "P0066",
+          "name": "Quinoa Vermicelli",
+          "weight": "180g",
+          "price": 130
+        },
+        {
+          "id": "P0067",
+          "name": "Little millet Vermicelli",
+          "weight": "180g",
+          "price": 125
+        },
+        {
+          "id": "P0068",
+          "name": "Amaranath noodles",
+          "weight": "180g",
+          "price": 130
+        },
+        {
+          "id": "P0069",
+          "name": "Moth Beans Pasta",
+          "weight": "180g",
+          "price": 149
+        },
+        {
+          "id": "P0070",
+          "name": "Protein Nut Crunch",
+          "weight": "200g",
+          "price": 499
+        },
+        {
+          "id": "P0071",
+          "name": "Soya bean noodles",
+          "weight": "180g",
+          "price": 130
+        },
+        {
+          "id": "P0072",
+          "name": "Jowar noodles",
+          "weight": "180g",
+          "price": 130
+        },
+        {
+          "id": "P0073",
+          "name": "Ragi vermicelli",
+          "weight": "180g",
+          "price": 140
+        },
+        {
+          "id": "P0074",
+          "name": "Quiona noodles",
+          "weight": "180g",
+          "price": 150
+        },
+        {
+          "id": "P0075",
+          "name": "Amaranath Vermicelli",
+          "weight": "180g",
+          "price": 125
+        },
+        {
+          "id": "P0076",
+          "name": "Ragi Noodles",
+          "weight": "180g",
+          "price": 140
+        },
+        {
+          "id": "P0077",
+          "name": "Moringa Kodo vermicelli",
+          "weight": "180g",
+          "price": 150
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "name": "Infusions",
+      "products": [
+        {
+          "id": "P0078",
+          "name": "Cleanse Renew Herbal",
+          "weight": "150g",
+          "price": 499
+        },
+        {
+          "id": "P0079",
+          "name": "Daily Wellness",
+          "weight": "100g",
+          "price": 399
+        },
+        {
+          "id": "P0080",
+          "name": "MouthFreshner",
+          "weight": "150g",
+          "price": 499
+        },
+        {
+          "id": "P0081",
+          "name": "Women Wellness",
+          "weight": "75g",
+          "price": 349
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "name": "Our New Products",
+      "products": [
+        {
+          "id": "P0082",
+          "name": "Hazel Nuts",
+          "weight": "200g",
+          "price": 699
+        },
+        {
+          "id": "P0083",
+          "name": "Adai Dosa Premix",
+          "weight": "500g",
+          "price": 349
+        },
+        {
+          "id": "P0084",
+          "name": "Bardri Cow GHee",
+          "weight": "500g",
+          "price": 1499
+        },
+        {
+          "id": "P0085",
+          "name": "Gir COw Ghee",
+          "weight": "500g",
+          "price": 1299
+        },
+        {
+          "id": "P0086",
+          "name": "Hemp Hearts",
+          "weight": "200g",
+          "price": 449
+        },
+        {
+          "id": "P0087",
+          "name": "Macadam nuts",
+          "weight": "200g",
+          "price": 499
+        },
+        {
+          "id": "P0088",
+          "name": "Munnnaka Rasin Seed",
+          "weight": "200g",
+          "price": 349
+        },
+        {
+          "id": "P0089",
+          "name": "Mountain Garlic",
+          "weight": "100g",
+          "price": 225
+        },
+        {
+          "id": "P0090",
+          "name": "Pecan nuts",
+          "weight": "200g",
+          "price": 529
+        },
+        {
+          "id": "P0091",
+          "name": "Walnuts",
+          "weight": "200g",
+          "price": 549
+        },
+        {
+          "id": "P0092",
+          "name": "Halim Seeds",
+          "weight": "300g",
+          "price": 249
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "name": "FLOURS / MALTS / PREMIX",
+      "products": [
+        {
+          "id": "P0093",
+          "name": "ABC Nutri malt",
+          "weight": "200g",
+          "price": 390
+        },
+        {
+          "id": "P0094",
+          "name": "Almond Ragi Mix",
+          "weight": "100g",
+          "price": 199
+        },
+        {
+          "id": "P0095",
+          "name": "Sattu Flour",
+          "weight": "250g",
+          "price": 199
+        },
+        {
+          "id": "P0096",
+          "name": "Health Mix",
+          "weight": "400g",
+          "price": 325
+        },
+        {
+          "id": "P0097",
+          "name": "Millet choco museli",
+          "weight": "250g",
+          "price": 279
+        },
+        {
+          "id": "P0098",
+          "name": "Millet Rasam Mix",
+          "weight": "250g",
+          "price": 199
+        },
+        {
+          "id": "P0099",
+          "name": "Profiber Atta",
+          "weight": "1kg",
+          "price": 320
+        },
+        {
+          "id": "P0100",
+          "name": "Multi Grain Atta",
+          "weight": "500g",
+          "price": 130
+        },
+        {
+          "id": "P0101",
+          "name": "Ragi Malt",
+          "weight": "500g",
+          "price": 199
+        },
+        {
+          "id": "P0102",
+          "name": "Ragi Milk Powder",
+          "weight": "200g",
+          "price": 299
+        },
+        {
+          "id": "P0103",
+          "name": "Protein Booster Mix",
+          "weight": "200g",
+          "price": 299
+        },
+        {
+          "id": "P0104",
+          "name": "Bone Muscle Booster",
+          "weight": "200g",
+          "price": 299
+        },
+        {
+          "id": "P0105",
+          "name": "Women Wellnes",
+          "weight": "200g",
+          "price": 325
+        },
+        {
+          "id": "P0106",
+          "name": "Sattu Butter Milk Mix",
+          "weight": "250g",
+          "price": 299
+        },
+        {
+          "id": "P0107",
+          "name": "Golden Turmeric Mix",
+          "weight": "120g",
+          "price": 399
+        },
+        {
+          "id": "P0108",
+          "name": "Bana Crunch Granola",
+          "weight": "250g",
+          "price": 275
+        },
+        {
+          "id": "P0109",
+          "name": "Moong Dal Pessaratu",
+          "weight": "250g",
+          "price": 249
+        },
+        {
+          "id": "P0110",
+          "name": "Betroot Pesaratuu",
+          "weight": "250g",
+          "price": 249
+        },
+        {
+          "id": "P0111",
+          "name": "Curry Leaf Pesarttu",
+          "weight": "250g",
+          "price": 249
+        },
+        {
+          "id": "P0112",
+          "name": "Moringa Pessarattuu",
+          "weight": "250g",
+          "price": 249
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "name": "MILLETS",
+      "products": [
+        {
+          "id": "P0113",
+          "name": "Barnyard Millet",
+          "weight": "500g",
+          "price": 149
+        },
+        {
+          "id": "P0114",
+          "name": "Foxtail Millet",
+          "weight": "500g",
+          "price": 149
+        },
+        {
+          "id": "P0115",
+          "name": "Kodo Millet",
+          "weight": "500g",
+          "price": 149
+        },
+        {
+          "id": "P0116",
+          "name": "Little Millet",
+          "weight": "500g",
+          "price": 149
+        },
+        {
+          "id": "P0117",
+          "name": "Millet Pongal Mix",
+          "weight": "250g",
+          "price": 199
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "name": "SPROUTED FLAKES",
+      "products": [
+        {
+          "id": "P0118",
+          "name": "Jowar FLakes",
+          "weight": "200g",
+          "price": 99
+        },
+        {
+          "id": "P0119",
+          "name": "Maize Flakes",
+          "weight": "200g",
+          "price": 99
+        },
+        {
+          "id": "P0120",
+          "name": "Ragi Flakes",
+          "weight": "200g",
+          "price": 99
+        },
+        {
+          "id": "P0121",
+          "name": "Quiona Flakes",
+          "weight": "200g",
+          "price": 199
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "name": "DALS",
+      "products": [
+        {
+          "id": "P0122",
+          "name": "Cow Pea",
+          "weight": "500g",
+          "price": 149
+        },
+        {
+          "id": "P0123",
+          "name": "Green Gram Whole",
+          "weight": "500g",
+          "price": 145
+        },
+        {
+          "id": "P0124",
+          "name": "pancharatna dal",
+          "weight": "500g",
+          "price": 155
+        },
+        {
+          "id": "P0125",
+          "name": "Turdal Spilt",
+          "weight": "500g",
+          "price": 175
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "name": "BEAUTY / BATH ESSENTIALS",
+      "products": [
+        {
+          "id": "P0126",
+          "name": "Avarampoo Soap",
+          "weight": "75g",
+          "price": 266
+        },
+        {
+          "id": "P0127",
+          "name": "Goat Milk Soap",
+          "weight": "75g",
+          "price": 266
+        },
+        {
+          "id": "P0128",
+          "name": "Charcoal Rose Soap",
+          "weight": "75g",
+          "price": 266
+        },
+        {
+          "id": "P0129",
+          "name": "Cotton Towel",
+          "weight": "nos",
+          "price": 399
+        },
+        {
+          "id": "P0130",
+          "name": "Glow Skin Oil",
+          "weight": "100ml",
+          "price": 650
+        },
+        {
+          "id": "P0131",
+          "name": "Hair Dye ( Pack Of 2 )",
+          "weight": "40g",
+          "price": 145
+        },
+        {
+          "id": "P0132",
+          "name": "Hair Dye ( Pack Of 3 )",
+          "weight": "60g",
+          "price": 399
+        },
+        {
+          "id": "P0133",
+          "name": "Hair Dye ( Pack Of 5 )",
+          "weight": "100g",
+          "price": 675
+        },
+        {
+          "id": "P0134",
+          "name": "Hair Dye ( Pack Of 10 )",
+          "weight": "200g",
+          "price": 1299
+        },
+        {
+          "id": "P0135",
+          "name": "Herbal Hair Wash Powder",
+          "weight": "200g",
+          "price": 449
+        },
+        {
+          "id": "P0136",
+          "name": "Kasturi Turmeric",
+          "weight": "25g",
+          "price": 199
+        },
+        {
+          "id": "P0137",
+          "name": "Kp Bath Powder",
+          "weight": "250g",
+          "price": 299
+        },
+        {
+          "id": "P0138",
+          "name": "MF Bath powder",
+          "weight": "250g",
+          "price": 325
+        },
+        {
+          "id": "P0139",
+          "name": "Red wine gel",
+          "weight": "30g",
+          "price": 599
+        },
+        {
+          "id": "P0140",
+          "name": "Kumkumadhi eye cream",
+          "weight": "15g",
+          "price": 549
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "name": "Masla Mix",
+      "products": [
+        {
+          "id": "P0141",
+          "name": "Curry Powder",
+          "weight": "250g",
+          "price": 249
+        },
+        {
+          "id": "P0142",
+          "name": "Pudina Punaranava",
+          "weight": "200g",
+          "price": 299
+        },
+        {
+          "id": "P0143",
+          "name": "Nalleru Karam",
+          "weight": "200g",
+          "price": 299
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "name": "Sand Roasted Seeds",
+      "products": [
+        {
+          "id": "P0144",
+          "name": "Flax seeds",
+          "weight": "250g",
+          "price": 149
+        },
+        {
+          "id": "P0145",
+          "name": "5 in 1 seed mix",
+          "weight": "250g",
+          "price": 269
+        },
+        {
+          "id": "P0146",
+          "name": "Pumkin seeds",
+          "weight": "250g",
+          "price": 270
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "name": "SEED CYCLING KIT",
+      "products": [
+        {
+          "id": "P0147",
+          "name": "Seed cycling kit",
+          "weight": "600g",
+          "price": 699
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "name": "RAVAS",
+      "products": [
+        {
+          "id": "P0148",
+          "name": "Dia Care Rava",
+          "weight": "500g",
+          "price": 159
+        },
+        {
+          "id": "P0149",
+          "name": "Emmer Wheat Ravva",
+          "weight": "500g",
+          "price": 180
+        },
+        {
+          "id": "P0150",
+          "name": "Jowar Ravva",
+          "weight": "500g",
+          "price": 170
+        },
+        {
+          "id": "P0151",
+          "name": "Diacare Ravva",
+          "weight": "500g",
+          "price": 159
+        }
+      ]
+    }
+  ]
+}
