@@ -23,8 +23,16 @@
       <details class="card no-print"><summary>Fill customer details (optional)</summary>
         <p><small>Leave empty to write by hand. These are not saved.</small></p>
         <form class="fields" id="customer">${SheetLayout.FIELDS.map(([k, l]) => input(k, l, fields[k] || "")).join("")}</form></details>
-      ${admin ? `<details class="card no-print" id="header-box" ${headerOpen ? "open" : ""}><summary>Website and contact numbers</summary>
-        <form class="fields" id="company">${input("website", "Website", settings.website)}${input("contacts", "Contact numbers", settings.contacts)}</form></details>
+      ${admin ? `<details class="card no-print" id="header-box" ${headerOpen ? "open" : ""}><summary>Header: Logo, website &amp; contact numbers</summary>
+        <form class="fields" id="company">
+          <label class="field">Print sheet logo
+            <select name="logo">
+              <option value="logo" ${(settings.logo || "logo") === "logo" ? "selected" : ""}>${UI.esc(SHEET_ASSETS.logo.label)}</option>
+              <option value="logo2" ${settings.logo === "logo2" ? "selected" : ""}>${UI.esc(SHEET_ASSETS.logo2.label)}</option>
+            </select>
+          </label>
+          ${input("website", "Website", settings.website)}${input("contacts", "Contact numbers", settings.contacts)}
+        </form></details>
         <details class="card no-print" id="remove-box" ${removeOpen ? "open" : ""}><summary>Edit or remove products (${sheet.rows.length} on sheet)</summary>
         <ul class="remove-list">${sheet.rows.map(r => `<li><span>${r.sno}. ${UI.esc(r.name)} <small>${UI.esc(r.weight)} · ₹${UI.price(r.price)}</small></span>
           <span class="row"><button type="button" class="icon-btn" data-edit="${UI.esc(r.id)}" aria-label="Edit ${UI.esc(r.name)}" title="Edit">${UI.icon("edit")}</button>
@@ -71,6 +79,7 @@
     if (admin) {
       UI.$("#save").onclick = () => { if (save()) UI.toast("Sale sheet saved."); };
       UI.$("#company").oninput = e => { Store.saveSettings({ [e.target.name]: e.target.value }); draw(); };
+      UI.$("#company").onchange = e => { Store.saveSettings({ [e.target.name]: e.target.value }); draw(); };
       UI.$("#header-box").ontoggle = e => { headerOpen = e.target.open; };
       UI.$("#remove-box").ontoggle = e => { removeOpen = e.target.open; };
       UI.$("#remove-box").onclick = async e => {

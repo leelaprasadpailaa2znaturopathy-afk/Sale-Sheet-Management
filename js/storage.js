@@ -21,7 +21,7 @@
     remove(key) { localStorage.removeItem(key); },
     data() { return this.get(KEYS.products); },
     saveData(d) { d.updatedAt = new Date().toISOString(); this.set(KEYS.products, d); },
-    settings() { return Object.assign({ website: "www.thegoodhealth.co.in", contacts: "99669 88888 , 83309 77777", fit: "auto" }, this.get(KEYS.settings, {})); },
+    settings() { return Object.assign({ website: "www.thegoodhealth.co.in", contacts: "99669 88888 , 83309 77777", fit: "auto", logo: "logo" }, this.get(KEYS.settings, {})); },
     saveSettings(patch) { this.set(KEYS.settings, Object.assign(this.settings(), patch)); },
 
     /* First run: copy the master JSON into the working copy. Never writes to the file itself. */

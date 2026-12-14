@@ -73,8 +73,9 @@
         image(asset, x + 7, y + 3.5, 27, 27);
         text(label, x + side / 2, y + 36, 11, side - 3, { align: "center", bold: true });
       });
-      const a = SHEET_ASSETS.logo, lh = 23.5, lw = lh * a.w / a.h;
-      image("logo", cx - lw / 2, y + 1.2, lw, lh);
+      const logoKey = SHEET_ASSETS[sheet.logo] ? sheet.logo : "logo";
+      const a = SHEET_ASSETS[logoKey], lh = 23.5, lw = Math.min(mid - 4, lh * a.w / a.h);
+      image(logoKey, cx - lw / 2, y + 1.2, lw, lh);
       line(M + side, y + 26, M + side + mid, y + 26, 0.35);
       line(M + side, y + 33.2, M + side + mid, y + 33.2, 0.35);
       text("Website : " + sheet.website, cx, y + 29.6, 14, mid - 4, { align: "center" });

@@ -32,7 +32,7 @@
       const ids = admin ? this.selection(data) : saved.items;
       const names = new Map(data.categories.map(c => [c.id, c.name]));
       return {
-        website: s.website, contacts: s.contacts, fit: s.fit, isSample: data.isSample, fields: {},
+        website: s.website, contacts: s.contacts, fit: s.fit, logo: s.logo || "logo", isSample: data.isSample, fields: {},
         rows: this.items(ids, data).map((p, i) => ({
           id: p.id, sno: i + 1, name: p.name, weight: p.unit, price: p.price, categoryId: p.categoryId, category: names.get(p.categoryId)
         }))
