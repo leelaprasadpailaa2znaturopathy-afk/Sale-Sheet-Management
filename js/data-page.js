@@ -16,6 +16,8 @@ App.start("data", function render(session) {
         <div><button type="button" class="btn" id="restore" ${backup ? "" : "disabled"}>Restore backup</button></div></section>
       <section class="card stack"><h2>Reload master file</h2><p>Replace the working copy with <code>data/products.json</code>.</p>
         <div><button type="button" class="btn danger" id="reload">Reload master file</button></div></section>
+      <section class="card stack"><h2>Wipe all data</h2><p>Clear all products, categories, selections, sale sheet, history and backup from this browser before importing fresh JSON.</p>
+        <div><button type="button" class="btn danger" id="wipe" ${data.products.length || data.categories.length || backup ? "" : "disabled"}>Wipe all data</button></div></section>
     </div>`;
   UI.$("#export").onclick = () => JsonManager.exportFile();
   UI.$("#file").onchange = async e => {
@@ -39,5 +41,14 @@ App.start("data", function render(session) {
       const file = new File([await res.text()], "data/products.json");
       if (await JsonManager.importFile(file)) { UI.toast("Master file loaded."); render(session); }
     } catch (e) { UI.toast("Could not read the master file. Use Live Server, or Import JSON instead.", "error"); }
+  };
+  UI.$("#wipe").onclick = async () => {
+    if (await UI.confirm("Wipe all product data?",
+      "This permanently deletes all products, categories, selections, saved sale sheet, history, and backup from this browser. Export a JSON backup first if you need it.",
+      "Wipe all data", true)) {
+      JsonManager.wipeAll();
+      UI.toast("All product data wiped.");
+      render(session);
+    }
   };
 });

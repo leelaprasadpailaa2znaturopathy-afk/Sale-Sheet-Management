@@ -184,10 +184,23 @@
 
     backup() {
       const current = Store.data();
-      if (current) Store.set(Store.KEYS.backup, {
-        at: new Date().toISOString(), data: current,
-        selection: Store.get(Store.KEYS.selection, []), sale: Store.get(Store.KEYS.sale)
-      });
+      if (!current || !current.products?.length) return;
+      try {
+        Store.remove(Store.KEYS.backup);
+        localStorage.setItem(Store.KEYS.backup, JSON.stringify({
+          at: new Date().toISOString(), data: current,
+          selection: Store.get(Store.KEYS.selection, []), sale: Store.get(Store.KEYS.sale)
+        }));
+      } catch (e) {
+        Store.remove(Store.KEYS.backup);
+      }
+    },
+
+    wipeAll() {
+      Auth.assertAdmin();
+      [Store.KEYS.backup, Store.KEYS.selection, Store.KEYS.sale, Store.KEYS.history].forEach(k => Store.remove(k));
+      Store.saveData({ categories: [], products: [], wiped: true });
+      try { sessionStorage.removeItem("orderDraft"); } catch (e) { /* optional */ }
     },
 
     async importText(text, sourceName = "Pasted JSON") {
