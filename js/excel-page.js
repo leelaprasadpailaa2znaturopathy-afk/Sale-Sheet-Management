@@ -3,7 +3,7 @@
     name: ["name", "productname", "product_name", "product name", "item", "itemname", "item_name", "title"],
     code: ["code", "productcode", "product_code", "sku", "itemcode", "item_code"],
     price: ["price", "saleprice", "sale_price", "sellingprice", "selling_price", "rate", "mrp", "amount"],
-    unit: ["unit", "size", "weight", "packsize", "pack_size", "quantity", "qty"],
+    unit: ["unit", "size", "weight", "packsize", "pack_size", "quantity", "qty", "internalreference", "internal_reference", "internal reference", "internalref", "internal_ref"],
     status: ["status"],
     category: ["category", "categoryname", "category_name", "category name"]
   };
@@ -121,6 +121,8 @@
       const catMap = new Map();
       let catIndex = 1;
       let skipped = 0;
+      const unitCol = Object.keys(mapping).find(index => mapping[index] === "unit");
+      const isInternalRef = unitCol !== undefined && /ref|internal/i.test(parsed.header[Number(unitCol)] || "");
       const getValue = (row, field) => {
         const column = Object.keys(mapping).find(index => mapping[index] === field &&
           row[index] !== null && row[index] !== undefined && String(row[index]).trim() !== "");
@@ -152,7 +154,7 @@
           name: String(name).trim(),
           code: String(code ?? "").trim(),
           price,
-          unit: UI.formatWeight(unit),
+          unit: isInternalRef ? UI.extractWeight(unit) : UI.formatWeight(unit),
           status: String(status ?? "").trim() || "Active",
           categoryId: catId
         });

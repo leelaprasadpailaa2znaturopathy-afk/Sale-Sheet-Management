@@ -3,4 +3,6 @@
 .form-grid .wide { grid-column: 1 / -1; }
 .change { font-size: 13px; }
 .change del { color: var(--text-secondary); }
+tr.missing-weight td { background: color-mix(in srgb, var(--status-sale) 9%, var(--surface-page)); color: var(--status-sale); }
+tr.missing-weight:hover td { background: color-mix(in srgb, var(--status-sale) 14%, var(--surface-page)); }
 @media (max-width: 560px) { .form-grid { grid-template-columns: 1fr; } }

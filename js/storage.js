@@ -121,7 +121,14 @@
     confirm(title, text, confirm = "Confirm", danger = false) {
       return this.modal({ title, body: `<p>${this.esc(text)}</p>`, confirm, danger });
     },
-    formatWeight(v) {
+    normalizeUnitToken(val, rawUnit) {
+      const u = String(rawUnit || "").toLowerCase();
+      if (u.startsWith("kg") || u.startsWith("kilogram")) return `${val} kg`;
+      if (u.startsWith("ml")) return `${val} ml`;
+      if (u === "l" || u.startsWith("ltr") || u.startsWith("lit")) return `${val} l`;
+      return `${val} g`;
+    },
+    extractWeight(v) {
       if (v === null || v === undefined) return "";
       if (typeof v === "number") {
         if (!Number.isFinite(v)) return "";
@@ -129,29 +136,26 @@
       }
       const s = String(v).trim();
       if (!s) return "";
-      const lower = s.toLowerCase();
-      const numMatch = s.match(/^(\d+(?:\.\d+)?)\s*(kg|g|gm|gms|kilogram|kilograms|gram|grams)?$/i);
-      if (numMatch) {
-        const val = Number(numMatch[1]);
-        const unitStr = (numMatch[2] || "").toLowerCase();
-        if (unitStr.startsWith("kg") || unitStr.startsWith("kilogram")) {
-          return val === 1 ? "1 kg" : `${val} kg`;
-        }
-        if (unitStr.startsWith("g") || unitStr.startsWith("gram")) {
-          return s;
-        }
-      }
-      if (lower.includes("kg") || lower.includes("kilogram")) {
-        return s.replace(/kilograms?/gi, "kg").replace(/\s+/g, " ");
-      }
-      if (lower.includes("g") || lower.includes("gram")) {
-        return s;
-      }
-      const num = Number(s);
-      if (!Number.isNaN(num) && Number.isFinite(num)) {
+      if (/^\d+(?:\.\d+)?$/.test(s)) {
+        const num = Number(s);
         return num >= 1 ? `${num} kg` : `${Math.round(num * 1000)} g`;
       }
-      return s;
+      const leadUnit = s.match(/^(\d+(?:\.\d+)?)\s*(kg|kilograms?|g|gm|gms|grams?|ml|l|ltr|litres?|liters?)(?=[\s._\-A-Za-z]|$)/i);
+      if (leadUnit) return this.normalizeUnitToken(Number(leadUnit[1]), leadUnit[2]);
+      const leadDot = s.match(/^(\d+(?:\.\d+)?)\.(?=[A-Za-z])/);
+      if (leadDot) {
+        const num = Number(leadDot[1]);
+        return num >= 10 ? `${num} g` : `${num} kg`;
+      }
+      const anywhere = s.match(/(?:^|[\s._\-])(\d+(?:\.\d+)?)\s*(kg|kilograms?|g|gm|gms|grams?|ml|l|ltr|litres?|liters?)(?=$|[\s._\-])/i);
+      if (anywhere) return this.normalizeUnitToken(Number(anywhere[1]), anywhere[2]);
+      return "";
+    },
+    formatWeight(v) {
+      const extracted = this.extractWeight(v);
+      if (extracted) return extracted;
+      if (v === null || v === undefined) return "";
+      return String(v).trim();
     },
     download(filename, content, type) {
       const a = document.createElement("a");

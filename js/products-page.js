@@ -19,15 +19,21 @@
         <tbody id="rows"></tbody></table></div>`;
     const names = new Map(data.categories.map(c => [c.id, c.name]));
     const draw = () => {
-      const list = Products.filter(data, state.q, state.cat).filter(p => !state.sel || selected.has(p.id));
-      UI.$("#count").textContent = `Showing ${list.length} of ${data.products.length} products`;
-      UI.$("#rows").innerHTML = list.map(p => `<tr data-id="${UI.esc(p.id)}">
-        <td>${UI.esc(p.name)}</td><td>${UI.esc(p.unit) || "-"}</td><td>${UI.esc(p.code) || "-"}</td>
+      const list = Products.filter(data, state.q, state.cat)
+        .filter(p => !state.sel || selected.has(p.id))
+        .sort((a, b) => Number(!!String(a.unit || "").trim()) - Number(!!String(b.unit || "").trim()));
+      const missingCount = list.filter(p => !String(p.unit || "").trim()).length;
+      UI.$("#count").textContent = `Showing ${list.length} of ${data.products.length} products${missingCount ? ` (${missingCount} missing weight)` : ""}`;
+      UI.$("#rows").innerHTML = list.map(p => {
+        const noWeight = !String(p.unit || "").trim();
+        return `<tr data-id="${UI.esc(p.id)}" class="${noWeight ? "missing-weight" : ""}">
+        <td>${UI.esc(p.name)}</td><td>${noWeight ? '<span class="badge sale">Missing</span>' : UI.esc(p.unit)}</td><td>${UI.esc(p.code) || "-"}</td>
         <td>${UI.esc(names.get(p.categoryId))}</td><td class="num">${UI.price(p.price)}</td>
         <td><span class="badge ${p.status === "Active" ? "success" : ""}">${p.status}</span></td>
         ${admin ? `<td class="actions"><button class="icon-btn" data-act="edit" aria-label="Edit ${UI.esc(p.name)}" title="Edit">${UI.icon("edit")}</button>
           <button class="icon-btn danger" data-act="delete" aria-label="Delete ${UI.esc(p.name)}" title="Delete">${UI.icon("trash")}</button></td>` : ""}
-      </tr>`).join("") || `<tr><td colspan="7" class="empty">No products match. Try another search or category.</td></tr>`;
+      </tr>`;
+      }).join("") || `<tr><td colspan="7" class="empty">No products match. Try another search or category.</td></tr>`;
     };
     UI.$("#q").oninput = e => { state.q = e.target.value; draw(); };
     UI.$("#cat").onchange = e => { state.cat = e.target.value; draw(); };
